@@ -1,0 +1,91 @@
+﻿{% extends 'base.html' %}
+
+{% block title %}Detalle de Expediente{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Expediente de: Juan Pérez</h2>
+        <a href="/expedientes/form" class="btn btn-warning">Editar Expediente</a>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Historial Médico General
+        </div>
+        <div class="card-body">
+            <p><strong>¿Padece alguna enfermedad crónica como diabetes, hipertensión, asma, epilepsia, enfermedades cardíacas, renales o autoinmunes?</strong> No.</p>
+            <p><strong>¿Está actualmente bajo tratamiento médico? ¿Cuál?</strong> No.</p>
+            <p><strong>¿Toma medicamentos de forma regular? ¿Cuáles y en qué dosis?</strong> No.</p>
+            <p><strong>¿Es alérgico(a) a algún medicamento, anestésico, alimento o sustancia? ¿Cuál?</strong> Alérgico a la penicilina.</p>
+            <p><strong>¿Ha recibido transfusiones de sangre? ¿En qué año?</strong> No.</p>
+            <p><strong>¿Ha tenido hepatitis, VIH/SIDA, tuberculosis u otra enfermedad infecciosa?</strong> No.</p>
+            <p><strong>¿Padece o ha padecido algún trastorno psicológico o psiquiátrico?</strong> No.</p>
+            <p><strong>¿Está en tratamiento psicológico o psiquiátrico actualmente?</strong> No.</p>
+            <p><strong>¿Ha tenido fiebre reumática?</strong> No.</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Antecedentes Quirúrgicos y Dentales
+        </div>
+        <div class="card-body">
+            <p><strong>¿Ha sido operado(a) anteriormente? ¿Qué procedimiento y en qué fecha?</strong> Apendicectomía en 2015.</p>
+            <p><strong>¿Ha tenido alguna reacción adversa a la anestesia? ¿Cuál?</strong> No.</p>
+            <p><strong>¿Sangra con facilidad al cepillarse o al cortarse?</strong> No.</p>
+            <p><strong>¿Ha presentado infecciones dentales frecuentes? ¿Con qué frecuencia?</strong> Ocasionalmente.</p>
+            <p><strong>¿Ha recibido tratamientos dentales previos como ortodoncia, endodoncia, implantes, prótesis o cirugías dentales?</strong> Ortodoncia en adolescencia.</p>
+            <p><strong>¿Con qué frecuencia acude al dentista?</strong> Una vez al año.</p>
+            <p><strong>¿Tiene miedo o ansiedad al acudir al dentista? ¿En qué nivel (1 a 10)?</strong> Nivel 3.</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Datos Específicos para Mujeres
+        </div>
+        <div class="card-body">
+            <p><strong>¿Está embarazada actualmente? ¿Cuántas semanas tiene?</strong> No aplica.</p>
+            <p><strong>¿Está en periodo de lactancia?</strong> No aplica.</p>
+            <p><strong>¿Utiliza algún método anticonceptivo hormonal? ¿Cuál?</strong> No aplica.</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Hábitos y Estilo de Vida
+        </div>
+        <div class="card-body">
+            <p><strong>¿Fuma? ¿Cuántos cigarrillos al día y desde hace cuánto tiempo?</strong> No.</p>
+            <p><strong>¿Consume bebidas alcohólicas? ¿Con qué frecuencia?</strong> Ocasionalmente.</p>
+            <p><strong>¿Consume drogas o sustancias ilícitas? ¿Qué tipo y con qué frecuencia?</strong> No.</p>
+            <p><strong>¿Con qué frecuencia se cepilla los dientes al día?</strong> Dos veces al día.</p>
+            <p><strong>¿Utiliza hilo dental?</strong> Sí.</p>
+            <p><strong>¿Utiliza enjuague bucal?</strong> Sí.</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Observaciones Generales
+        </div>
+        <div class="card-body">
+            <p>Paciente en buen estado general. Mantener controles regulares.</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            Documentos de Consentimiento
+        </div>
+        <div class="card-body">
+            <p><a href="#" class="btn btn-info"><i class="bi bi-file-earmark-pdf"></i> Ver Ficha de Consentimiento</a></p>
+        </div>
+    </div>
+
+    <p class="text-muted text-end">Última actualización: 07-03-2026 12:00</p>
+
+    <a href="/pacientes/detail" class="btn btn-secondary mt-3">Volver al Detalle del Paciente</a>
+</div>
+{% endblock %}

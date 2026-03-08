@@ -1,0 +1,97 @@
+﻿{% extends 'base.html' %}
+
+{% block title %}Pagos Realizados{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Pagos Realizados</h2>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover table-striped">
+            <thead>
+                <tr>
+                    <th>Cita (Paciente)</th>
+                    <th>Monto</th>
+                    <th>Método de Pago</th>
+                    <th>Fecha de Pago</th>
+                    <th>Estado</th>
+                    <th>Actualizar Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <a href="/pacientes/detail">
+                            Juan Pérez (2026-03-10 10:00)
+                        </a>
+                    </td>
+                    <td>.00</td>
+                    <td>Efectivo</td>
+                    <td>2026-03-05 15:00</td>
+                    <td>
+                        <span class="badge bg-success">Completado</span>
+                    </td>
+                    <td>
+                        <form class="d-flex align-items-center">
+                            <select name="estado" class="form-select form-select-sm me-2">
+                                <option value="Pendiente">Pendiente</option>
+                                <option value="Completado" selected>Completado</option>
+                                <option value="Cancelado">Cancelado</option>
+                            </select>
+                            <button type="submit" class="btn btn-sm btn-primary">Guardar</button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="/pacientes/detail">
+                            María García (2026-03-11 14:30)
+                        </a>
+                    </td>
+                    <td>.00</td>
+                    <td>Tarjeta</td>
+                    <td>2026-03-04 11:30</td>
+                    <td>
+                        <span class="badge bg-success">Completado</span>
+                    </td>
+                    <td>
+                        <form class="d-flex align-items-center">
+                            <select name="estado" class="form-select form-select-sm me-2">
+                                <option value="Pendiente">Pendiente</option>
+                                <option value="Completado" selected>Completado</option>
+                                <option value="Cancelado">Cancelado</option>
+                            </select>
+                            <button type="submit" class="btn btn-sm btn-primary">Guardar</button>
+                        </form>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <a href="/pacientes/detail">
+                            Carlos López (2026-03-12 09:00)
+                        </a>
+                    </td>
+                    <td>.00</td>
+                    <td>Transferencia</td>
+                    <td>2026-03-03 16:45</td>
+                    <td>
+                        <span class="badge bg-secondary">Pendiente</span>
+                    </td>
+                    <td>
+                        <form class="d-flex align-items-center">
+                            <select name="estado" class="form-select form-select-sm me-2">
+                                <option value="Pendiente" selected>Pendiente</option>
+                                <option value="Completado">Completado</option>
+                                <option value="Cancelado">Cancelado</option>
+                            </select>
+                            <button type="submit" class="btn btn-sm btn-primary">Guardar</button>
+                        </form>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

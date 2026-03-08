@@ -1,0 +1,258 @@
+/* ======================================================
+   VARIABLES BASE (VALORES POR DEFECTO)
+====================================================== */
+:root {
+    /* Layout */
+    --bg-color: #0F1D3F;
+    --card-color: #1C2E4A;
+    --text-main: #F8F8F8;
+
+    /* Tables / Borders */
+    --accent-color: #B0C4DE;
+    --border-color: #B0C4DE;
+
+    /* Dashboard Cards (Valores por defecto) */
+    --pacientes-bg: #3B82F6;
+    --citas-hoy-bg: #34A853;
+    --citas-futuras-bg: #00CFE8;
+    --ingresos-bg: #eacf5f;
+    --dash-text: #ffffff;
+}
+
+/* ======================================================
+   ANIMACIÓN SUAVE DE CAMBIO DE TEMA
+====================================================== */
+* {
+    transition: 
+        background-color 0s ease-in-out,
+        color 0s ease-in-out,
+        border-color 0s ease-in-out,
+        box-shadow 0s ease-in-out;
+}
+
+/* ======================================================
+   TEMAS
+====================================================== */
+
+/* -------- Tema oscuro -------- */
+.theme-dark {
+    --bg-color: #0F1D3F;
+    --card-color: #1C2E4A;
+    --text-main: #FFFFFF;
+
+    --accent-color: #B0C4DE;
+    --border-color: #B0C4DE;
+
+    --pacientes-bg: #3B82F6;
+    --citas-hoy-bg: #34A853;
+    --citas-futuras-bg: #00CFE8;
+    --ingresos-bg: #a9a701;
+    --dash-text: #ffffff;
+}
+
+/* -------- Tema claro -------- */
+.theme-light {
+    --bg-color: #A3FADB;
+    --card-color: #FFFFFF;
+    --text-main: #000000;
+
+    --accent-color: #8BB9E3;
+    --border-color: #C2D4E8;
+
+    --pacientes-bg: #73adf9;
+    --citas-hoy-bg: #79ff96;
+    --citas-futuras-bg: #51ebff;
+    --ingresos-bg: #f8de68;
+    --dash-text: #000000;
+}
+
+/* -------- Tema premium -------- */
+.theme-premium {
+    --bg-color: #B2DFFF;
+    --card-color: #FFFFFF;
+    --text-main: #000000;
+
+    --accent-color: #A7C5EB;
+    --border-color: #CDAA7D;
+
+    --pacientes-bg: #5C9EFF;
+    --citas-hoy-bg: #7BD89F;
+    --citas-futuras-bg: #6EE7EB;
+    --ingresos-bg: #F9D86A;
+    --dash-text: #000000;
+}
+
+/* ======================================================
+   ESTILOS GENERALES
+====================================================== */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+}
+
+/* ======================================================
+   NAVBAR
+====================================================== */
+.navbar {
+    background-color: var(--card-color);
+    border-bottom: 4px solid var(--border-color);
+    padding: 0.7rem 1.4rem;
+}
+
+.navbar-nav .nav-link {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+/* Botón cerrar sesión */
+.navbar-nav .btn-danger {
+    background-color: #D9534F;
+    border-color: #D9534F;
+    color: white;
+}
+
+/* ======================================================
+   CARDS GENERALES
+====================================================== */
+.card,
+.card-body,
+.card-header {
+    background-color: var(--card-color);
+    border-color: var(--border-color);
+    color: var(--text-main);
+    border-radius: 15px; /* mejora premium */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); /* mejora premium */
+}
+
+/* ======================================================
+   DASHBOARD CARDS
+====================================================== */
+.card.bg-pacientes,
+.card.bg-pacientes .card-body {
+    background-color: var(--pacientes-bg) !important;
+    color: var(--dash-text);
+}
+
+.card.bg-citas-hoy,
+.card.bg-citas-hoy .card-body {
+    background-color: var(--citas-hoy-bg) !important;
+    color: var(--dash-text);
+}
+
+.card.bg-citas-futuras,
+.card.bg-citas-futuras .card-body {
+    background-color: var(--citas-futuras-bg) !important;
+    color: var(--dash-text);
+}
+
+.card.bg-ingresos,
+.card.bg-ingresos .card-body {
+    background-color: var(--ingresos-bg) !important;
+    color: var(--dash-text);
+}
+
+/* ======================================================
+   TABLAS
+====================================================== */
+.table {
+    background-color: var(--card-color);
+    color: var(--text-main);
+}
+
+.table thead th {
+    background-color: var(--accent-color);
+    color: #000;
+}
+
+.table tbody td {
+    background-color: transparent;
+    color: var(--text-main);
+}
+
+/* ======================================================
+   FORMULARIOS / LOGIN
+====================================================== */
+
+/* inputs más premium */
+.form-control {
+    border-radius: 10px;
+    padding: 0.65rem;
+    border: 1.6px solid var(--border-color);
+    transition: all 0.3s ease-in-out !important;
+}
+
+.form-control:focus {
+    border-color: #1A73E8 !important;
+    box-shadow: 0 0 6px rgba(26, 115, 232, 0.35) !important;
+}
+
+/* login card mejorado */
+.login-card {
+    border-radius: 18px;
+    padding: 2rem;
+    background-color: var(--card-color);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* título */
+.login-card h2 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    margin-bottom: 1.4rem;
+    text-align: center;
+}
+
+/* botón iniciar sesión */
+.btn-login {
+    background-color: #1A73E8;
+    color: white;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.7rem;
+    transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(26, 115, 232, 0.25);
+}
+
+/* ======================================================
+   FIX TEMA OSCURO - INPUTS
+====================================================== */
+.theme-dark .form-control,
+.theme-dark input,
+.theme-dark textarea,
+.theme-dark select {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
+/* Cursor, placeholder */
+.theme-dark .form-control::placeholder {
+    color: #444 !important;
+}
+
+.theme-dark input:-webkit-autofill {
+    -webkit-text-fill-color: #000 !important;
+}
+
+/* ======================================================
+   FIX GLOBAL DE TEXTO
+====================================================== */
+body, 
+p, span, label, a, li,
+h1, h2, h3, h4, h5, h6,
+.nav-link,
+.card, .card-body, .card-header,
+.table, .table td, .table th,
+.form-label, .form-control,
+.auth-form, .auth-form *,
+button, input, select, textarea {
+    color: var(--text-main) !important;
+}
+
+.text-muted {
+    color: var(--text-main) !important;
+    opacity: 0.8 !important;
+}

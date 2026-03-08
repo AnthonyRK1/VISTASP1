@@ -1,0 +1,64 @@
+﻿{% extends 'base.html' %}
+
+{% block title %}Agenda de Citas{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Agenda de Citas</h2>
+        <a href="/agenda/add" class="btn btn-primary">Agregar Nueva Cita</a>
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-hover table-striped">
+            <thead>
+                <tr>
+                    <th>Paciente</th>
+                    <th>Fecha y Hora</th>
+                    <th>Motivo</th>
+                    <th>Precio</th>
+                    <th>Estado</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="/pacientes/detail">Juan Pérez</a></td>
+                    <td>2026-03-10 10:00</td>
+                    <td>Limpieza dental</td>
+                    <td>.00</td>
+                    <td>Programada</td>
+                    <td>
+                        <a href="/agenda/edit" class="btn btn-warning btn-sm me-1">Editar</a>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                        <a href="/pagos/add" class="btn btn-primary btn-sm ms-1">Registrar Pago</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><a href="/pacientes/detail">María García</a></td>
+                    <td>2026-03-11 14:30</td>
+                    <td>Consulta general</td>
+                    <td>.00</td>
+                    <td>Programada</td>
+                    <td>
+                        <a href="/agenda/edit" class="btn btn-warning btn-sm me-1">Editar</a>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                        <a href="/pagos/add" class="btn btn-primary btn-sm ms-1">Registrar Pago</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td><a href="/pacientes/detail">Carlos López</a></td>
+                    <td>2026-03-12 09:00</td>
+                    <td>Extracción</td>
+                    <td>.00</td>
+                    <td>Completada</td>
+                    <td>
+                        <a href="/agenda/edit" class="btn btn-warning btn-sm me-1">Editar</a>
+                        <button type="button" class="btn btn-danger btn-sm">Eliminar</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

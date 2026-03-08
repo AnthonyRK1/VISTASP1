@@ -1,0 +1,169 @@
+﻿{% extends 'base.html' %}
+
+{% block title %}Editar Expediente{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Editar Expediente de: Juan Pérez</h2>
+    <form>
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Antecedentes Médicos Generales
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="enfermedad_cronica" class="form-label">¿Padece alguna enfermedad crónica como diabetes, hipertensión, asma, epilepsia, enfermedades cardíacas, renales o autoinmunes?</label>
+                    <textarea class="form-control" id="enfermedad_cronica" name="enfermedad_cronica" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="tratamiento_medico" class="form-label">¿Está actualmente bajo tratamiento médico? ¿Cuál?</label>
+                    <textarea class="form-control" id="tratamiento_medico" name="tratamiento_medico" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="medicamentos_regulares" class="form-label">¿Toma medicamentos de forma regular? ¿Cuáles y en qué dosis?</label>
+                    <textarea class="form-control" id="medicamentos_regulares" name="medicamentos_regulares" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="alergias" class="form-label">¿Es alérgico(a) a algún medicamento, anestésico, alimento o sustancia? ¿Cuál?</label>
+                    <textarea class="form-control" id="alergias" name="alergias" rows="2">Alérgico a la penicilina.</textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="transfusiones_sangre" class="form-label">¿Ha recibido transfusiones de sangre? ¿En qué año?</label>
+                    <input type="text" class="form-control" id="transfusiones_sangre" name="transfusiones_sangre">
+                </div>
+                <div class="mb-3">
+                    <label for="enfermedad_infecciosa" class="form-label">¿Ha tenido hepatitis, VIH/SIDA, tuberculosis u otra enfermedad infecciosa?</label>
+                    <textarea class="form-control" id="enfermedad_infecciosa" name="enfermedad_infecciosa" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="trastorno_psicologico" class="form-label">¿Padece o ha padecido algún trastorno psicológico o psiquiátrico como depresión, ansiedad, esquizofrenia, etc.?</label>
+                    <textarea class="form-control" id="trastorno_psicologico" name="trastorno_psicologico" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="tratamiento_psicologico" class="form-label">¿Está en tratamiento psicológico o psiquiátrico actualmente?</label>
+                    <textarea class="form-control" id="tratamiento_psicologico" name="tratamiento_psicologico" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="fiebre_reumatica" class="form-label">¿Ha tenido fiebre reumática?</label>
+                    <input type="text" class="form-control" id="fiebre_reumatica" name="fiebre_reumatica">
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Antecedentes Quirúrgicos y Dentales
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="operaciones_previas" class="form-label">¿Ha sido operado(a) anteriormente? ¿Qué procedimiento y en qué fecha?</label>
+                    <textarea class="form-control" id="operaciones_previas" name="operaciones_previas" rows="2">Apendicectomía en 2015.</textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="reaccion_anestesia" class="form-label">¿Ha tenido alguna reacción adversa a la anestesia? ¿Cuál?</label>
+                    <textarea class="form-control" id="reaccion_anestesia" name="reaccion_anestesia" rows="2"></textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="sangra_facilidad" class="form-label">¿Sangra con facilidad al cepillarse o al cortarse?</label>
+                    <input type="text" class="form-control" id="sangra_facilidad" name="sangra_facilidad">
+                </div>
+                <div class="mb-3">
+                    <label for="infecciones_dentales_frecuentes" class="form-label">¿Ha presentado infecciones dentales frecuentes? ¿Con qué frecuencia?</label>
+                    <input type="text" class="form-control" id="infecciones_dentales_frecuentes" name="infecciones_dentales_frecuentes">Ocasionalmente</input>
+                </div>
+                <div class="mb-3">
+                    <label for="tratamientos_dentales_previos" class="form-label">¿Ha recibido tratamientos dentales previos como ortodoncia, endodoncia, implantes, prótesis o cirugías dentales?</label>
+                    <textarea class="form-control" id="tratamientos_dentales_previos" name="tratamientos_dentales_previos" rows="2">Ortodoncia en adolescencia.</textarea>
+                </div>
+                <div class="mb-3">
+                    <label for="frecuencia_dentista" class="form-label">¿Con qué frecuencia acude al dentista?</label>
+                    <input type="text" class="form-control" id="frecuencia_dentista" name="frecuencia_dentista">Una vez al año</input>
+                </div>
+                <div class="mb-3">
+                    <label for="miedo_ansiedad_dentista" class="form-label">¿Tiene miedo o ansiedad al acudir al dentista? ¿En qué nivel (1 a 10)?</label>
+                    <input type="number" class="form-control" id="miedo_ansiedad_dentista" name="miedo_ansiedad_dentista" min="1" max="10">3</input>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Datos Específicos para Mujeres
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="embarazada" class="form-label">¿Está embarazada actualmente? ¿Cuántas semanas tiene?</label>
+                    <input type="text" class="form-control" id="embarazada" name="embarazada">
+                </div>
+                <div class="mb-3">
+                    <label for="periodo_lactancia" class="form-label">¿Está en periodo de lactancia?</label>
+                    <input type="text" class="form-control" id="periodo_lactancia" name="periodo_lactancia">
+                </div>
+                <div class="mb-3">
+                    <label for="metodo_anticonceptivo" class="form-label">¿Utiliza algún método anticonceptivo hormonal? ¿Cuál?</label>
+                    <textarea class="form-control" id="metodo_anticonceptivo" name="metodo_anticonceptivo" rows="2"></textarea>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Hábitos y Estilo de Vida
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="fuma" class="form-label">¿Fuma? ¿Cuántos cigarrillos al día y desde hace cuánto tiempo?</label>
+                    <input type="text" class="form-control" id="fuma" name="fuma">
+                </div>
+                <div class="mb-3">
+                    <label for="consume_alcohol" class="form-label">¿Consume bebidas alcohólicas? ¿Con qué frecuencia?</label>
+                    <input type="text" class="form-control" id="consume_alcohol" name="consume_alcohol">Ocasionalmente</input>
+                </div>
+                <div class="mb-3">
+                    <label for="consume_drogas" class="form-label">¿Consume drogas o sustancias ilícitas? ¿Qué tipo y con qué frecuencia?</label>
+                    <input type="text" class="form-control" id="consume_drogas" name="consume_drogas">
+                </div>
+                <div class="mb-3">
+                    <label for="frecuencia_cepillado" class="form-label">¿Con qué frecuencia se cepilla los dientes al día?</label>
+                    <input type="text" class="form-control" id="frecuencia_cepillado" name="frecuencia_cepillado">Dos veces al día</input>
+                </div>
+                <div class="mb-3">
+                    <label for="usa_hilo_dental" class="form-label">¿Utiliza hilo dental?</label>
+                    <input type="text" class="form-control" id="usa_hilo_dental" name="usa_hilo_dental">Sí</input>
+                </div>
+                <div class="mb-3">
+                    <label for="usa_enjuague_bucal" class="form-label">¿Utiliza enjuague bucal?</label>
+                    <input type="text" class="form-control" id="usa_enjuague_bucal" name="usa_enjuague_bucal">Sí</input>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Observaciones Generales
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="observaciones_generales" class="form-label">¿Presenta actualmente algún síntoma adicional o desea realizar algún comentario relevante para su atención dental?</label>
+                    <textarea class="form-control" id="observaciones_generales" name="observaciones_generales" rows="3">Paciente en buen estado general. Mantener controles regulares.</textarea>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                Documento de Consentimiento
+            </div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="consentimiento_pdf" class="form-label">Subir Ficha de Consentimiento (PDF):</label>
+                    <input class="form-control" type="file" id="consentimiento_pdf" name="consentimiento_pdf" accept=".pdf">
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-success">Actualizar Expediente</button>
+        <a href="/expedientes/detail" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
+{% endblock %}
